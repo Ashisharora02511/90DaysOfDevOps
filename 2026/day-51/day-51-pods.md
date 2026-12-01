@@ -58,9 +58,6 @@ Yes i can see Nginx welcome page inside po
 ### Task 2: Create a Custom Pod (BusyBox)
 Write a new manifest `busybox-pod.yaml` from scratch (do not copy-paste the nginx one):
 
-### Task 2: Create a Custom Pod (BusyBox)
-Write a new manifest `busybox-pod.yaml` from scratch (do not copy-paste the nginx one):
-
 ```yaml
 apiVersion: v1
 kind: Pod
